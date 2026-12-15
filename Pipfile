@@ -9,6 +9,7 @@ importlib-resources = "5.10.0"
 ipdb = "0.13.9"
 
 [dev-packages]
+pytest = "8.3.5"
 
 [requires]
 python_full_version = "3.8.13"
